@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="sage_50">#F5F7F1</color>
+    <color name="sage_100">#E7ECE1</color>
+    <color name="sage_500">#577A5A</color>
+    <color name="sage_700">#2F5135</color>
+    <color name="ink_900">#1C211D</color>
+    <color name="ink_600">#596258</color>
+    <color name="surface_light">#FEFFFB</color>
+    <color name="surface_dark">#171C18</color>
+    <color name="surface_dark_high">#202820</color>
+    <color name="amber_500">#B9792B</color>
+    <color name="action_primary">#3F6F45</color>
+    <color name="action_primary_dark">#5F8D64</color>
+    <color name="action_on_primary">#FFFFFF</color>
+    <color name="action_on_primary_dark">#101610</color>
+</resources>

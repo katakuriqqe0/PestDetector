@@ -1,0 +1,17 @@
+ants
+aphids
+armyworm
+bees
+beetle
+bollworm
+caterpillar
+earthworms
+earwig
+grasshopper
+mites
+mosquito
+moth
+sawfly
+slug
+snail
+stem_borer

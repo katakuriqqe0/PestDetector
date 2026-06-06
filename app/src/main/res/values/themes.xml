@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PestDetector" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_app</item>
+        <item name="colorPrimary">@color/sage_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/sage_100</item>
+        <item name="colorSecondary">@color/amber_500</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="android:textColorPrimary">@color/ink_900</item>
+        <item name="android:textColorSecondary">@color/ink_600</item>
+        <item name="fontFamily">sans</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+
+    <style name="Theme.PestDetector" parent="Base.Theme.PestDetector" />
+</resources>
